@@ -126,7 +126,7 @@ public class EmployeesController : ControllerBase
 
   private IDbConnection CreateConnection()
   {
-    return new MySqlConnection("server=localhost;port=3306;database=dapperdemodb;user=root;password=;");
+    return new MySqlConnection("server=0.0.0.0;port=5151;database=dapperdemodb;user=root;password=;");
   }
 
 

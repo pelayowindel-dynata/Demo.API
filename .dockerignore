@@ -1,0 +1,26 @@
+# .NET build outputs
+bin/
+obj/
+
+# VS/VS Code
+.vs/
+.vscode/
+
+# User-specific
+*.user
+*.suo
+
+# Logs
+*.log
+
+# NuGet
+**/packages/
+*.nupkg
+
+# Docker
+Dockerfile*
+**/.dockerignore
+
+# Other
+Thumbs.db
+*.DS_Store
